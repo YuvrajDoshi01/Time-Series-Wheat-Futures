@@ -5,9 +5,8 @@ A quantitative time-series modeling project analyzing 25 years of daily wheat fu
 ---
 
 ## Immediate Next Steps
-- [ ] Email professor with finalized group member details.
-- [ ] Pull historical wheat futures price series via Bloomberg Terminal (check for contract roll rules and seasonality).
-- [ ] Run Box-Cox transformation to evaluate and stabilize variance across cycles.
+- [x] Email professor with finalized group member details.
+- [x] Run Box-Cox transformation to evaluate and stabilize variance across cycles.
 
 ---
 
